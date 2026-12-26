@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modern B2B Distributor Ordering Portal — concept demo by 92 Logics</title>
+<meta name="description" content="Catalogue, quote cart, order status and AI product suggestions for promotional and printed goods distributors. Concept demo by 92 Logics. Example data only.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="concept-banner" role="note"><strong>Concept:</strong> modernised replacement for a legacy WebForms screen</div>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./"><span class="logo" aria-hidden="true">🏷️</span><span>Distributor Portal <small>concept demo</small></span></a>
+    <div class="tabs" role="tablist" aria-label="Demo screens">
+      <button type="button" role="tab" id="tab-catalogue" aria-controls="catalogue" aria-selected="true" tabindex="0">Catalogue</button>
+      <button type="button" role="tab" id="tab-cart" aria-controls="cart" aria-selected="false" tabindex="-1">Quote cart</button>
+      <button type="button" role="tab" id="tab-orders" aria-controls="orders" aria-selected="false" tabindex="-1">Order status</button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <div class="wrap page-head">
+    <div>
+      <h1>Distributor ordering portal, modernised</h1>
+      <p class="lead">Browse a catalogue, build a quote cart, follow order status, and see AI product suggestions.</p>
+    </div>
+    <span class="chip" title="All names, numbers and records on this page are made up">Example data</span>
+  </div>
+<section class="wrap panel" role="tabpanel" id="catalogue" aria-labelledby="tab-catalogue" >
+
+<div class="row" style="margin-bottom:1rem">
+  <label for="pq" style="margin:0">Search products</label><input id="pq" type="search" style="width:auto;flex:1 1 14rem" placeholder="e.g. bottle, bag, pen">
+  <label for="pc" style="margin:0">Category</label><select id="pc" style="width:auto"><option value="all">All</option><option>Drinkware</option><option>Bags</option><option>Writing</option><option>Apparel</option></select>
+  <span class="chip">Example data</span>
+</div>
+<div class="grid g4" id="cat"></div>
+
+</section>
+<section class="wrap panel" role="tabpanel" id="cart" aria-labelledby="tab-cart"  hidden>
+
+<div class="grid split">
+  <div class="card">
+    <h2>Quote cart <span class="chip">Example data</span></h2>
+    <div class="table-wrap"><table><caption class="sr-only">Items in the quote cart</caption><thead><tr><th scope="col">Product</th><th scope="col">Decoration</th><th scope="col">Qty</th><th scope="col">Unit</th><th scope="col">Line</th><th scope="col"><span class="sr-only">Remove</span></th></tr></thead><tbody id="cartRows"></tbody></table></div>
+    <p id="cartTotal" style="text-align:right;font-weight:700"></p>
+    <div class="row end"><button type="button" class="primary" id="quoteBtn">Request quote</button></div>
+    <p id="quoteMsg" role="status" class="small"></p>
+  </div>
+  <div class="card ai">
+    <h2><span class="ai-tag">✦ AI suggestion</span> Goes well with your cart</h2>
+    <div id="sugg" aria-live="polite"></div>
+    <p class="ai-note">Simulated with simple pairing rules between product categories.</p>
+  </div>
+</div>
+
+</section>
+<section class="wrap panel" role="tabpanel" id="orders" aria-labelledby="tab-orders"  hidden>
+
+<div class="grid split">
+  <div class="card"><h2>Orders <span class="chip">Example data</span></h2><ul class="list" id="ordList" aria-label="Orders"></ul></div>
+  <div class="card"><h2 id="ordTitle">Order status</h2><ol class="timeline" id="ordTl" aria-label="Order status timeline"></ol></div>
+</div>
+
+</section>
+</main>
+<footer class="foot">
+  <p>Concept demo by 92 Logics — <a href="https://www.92logics.com">https://www.92logics.com</a></p>
+  <p class="small">Independent concept with fictional example data. Not affiliated with, and not based on the screens, code or data of, any existing product.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
